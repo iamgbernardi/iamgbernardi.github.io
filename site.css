@@ -19,7 +19,11 @@ code{font-size:.92em}
 .top a{text-decoration:none;font-size:16px;padding-block:8px}
 .top a:hover{text-decoration:underline}
 .top .me{font-weight:700;color:var(--navy)}
-.top span{display:flex;gap:22px}
+.top span{display:flex;gap:22px;align-items:center}
+.top .lang{gap:4px;font-size:15px}
+.top .lang :is(a,b){font-size:15px;padding:5px 9px;border:1px solid transparent}
+.top .lang b{border-color:var(--teal);color:var(--navy)}
+:is(th,h2,h3) strong{font-weight:inherit}
 .bottom{max-width:912px;padding-inline:0;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-block:24px 40px;margin-top:64px;color:var(--muted);font-size:15px}
 
 /* home */
@@ -146,5 +150,13 @@ figcaption{color:var(--muted);font-size:15px;line-height:1.45;margin-top:10px}
   tbody :is(th,td){border:0;padding:8px 14px}
   tbody th{background:var(--wash)}
   td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-size:13px;font-weight:700;color:var(--teal)}
+}
+@media (max-width:720px){
+  html[lang="pt-BR"] .diagram::before{content:"Deslize para ver o diagrama inteiro →"}
+}
+@media (max-width:480px){
+  .top{flex-wrap:wrap;row-gap:0;padding-block:12px}
+  .top>span{width:100%;gap:18px}
+  .top .lang{margin-left:auto}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
