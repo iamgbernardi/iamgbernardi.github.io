@@ -127,6 +127,21 @@ figcaption{color:var(--muted);font-size:15px;line-height:1.45;margin-top:10px}
 .axis svg .lane{stroke:var(--line)}
 .axis svg polygon{stroke-width:1.1}
 
+/* applicant screening */
+.screening ul{padding-left:22px;margin:0 0 20px}
+.screening :is(.cuts,.questions,.changes) tbody th{width:20%}
+.code{margin:0 0 14px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);font:14px/1.5 Consolas,Menlo,monospace;color:var(--navy);overflow-x:auto}
+.screening svg .step{font-size:12.5px;font-weight:650}
+.screening svg .step-l{font-size:12.5px;font-weight:700;fill:var(--paper)}
+.screening svg .line{stroke:var(--muted);stroke-width:1.3;fill:none}
+.screening svg .fill{fill:var(--line);stroke:var(--muted);stroke-width:1}
+.screening svg .fill2{fill:var(--sand);stroke:var(--amber);stroke-width:1}
+.screening svg :is(circle,rect).mark{fill:#fff;stroke:var(--teal);stroke-width:1.3}
+.screening svg .small{font-size:11px}
+.screening svg .small-l{font-size:11px;fill:var(--paper)}
+.screening svg rect.bar{fill:var(--teal);stroke:none}
+.screening svg .val{font-weight:700;fill:var(--navy)}
+
 @media (max-width:720px){
   main,.top,.bottom{padding-inline:18px}
   .bottom{margin-inline:18px;padding-inline:0}
@@ -160,3 +175,5 @@ figcaption{color:var(--muted);font-size:15px;line-height:1.45;margin-top:10px}
   .top .lang{margin-left:auto}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.screening svg rect.gap{fill:var(--paper);stroke:none}
+.screening img.panel,.screening figure .zoom img{display:block;width:100%;height:auto}
