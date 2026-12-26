@@ -177,3 +177,15 @@ figcaption{color:var(--muted);font-size:15px;line-height:1.45;margin-top:10px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .screening svg rect.gap{fill:var(--paper);stroke:none}
 .screening img.panel,.screening figure .zoom img{display:block;width:100%;height:auto}
+
+/* work and waiting */
+.waiting svg rect:is(.t-trab,.t-soc,.t-cli,.t-art){stroke:none}
+.waiting svg rect.t-trab{fill:#008066}
+.waiting svg rect.t-soc{fill:#e39a2d}
+.waiting svg rect.t-cli{fill:#5b84cf}
+.waiting svg rect.t-art{fill:#a8432c}
+.waiting svg text.on{fill:#fff;font-size:11.5px;font-weight:700}
+.waiting svg text.on-soc{fill:var(--navy);font-size:11.5px;font-weight:700}
+.waiting svg .tick{stroke:var(--line);stroke-width:1}
+.waiting svg .big{font-size:20px;font-weight:700;fill:var(--navy)}
+.waiting .perguntas tbody th{width:50%}
